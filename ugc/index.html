@@ -30,6 +30,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/css/style.css">
 <link rel="stylesheet" href="../assets/css/ugc.css">
+<link rel="stylesheet" href="../assets/css/anfrage.css">
 
 <script type="application/ld+json">
 {
@@ -96,7 +97,7 @@
         die mich immer wieder buchen.
       </p>
       <div class="booking-actions ugc-hero-actions reveal">
-        <a class="btn btn-primary" href="https://wa.me/491624267272" target="_blank" rel="noopener">Per WhatsApp anfragen</a>
+        <a class="btn btn-primary" href="#anfrage">Projekt anfragen</a>
         <a class="btn btn-ghost" href="#cases">Beispiele ansehen</a>
       </div>
     </div>
@@ -213,19 +214,50 @@
 
   <!-- ANFRAGE -->
   <section class="section section--alt section-booking" id="anfrage">
-    <div class="booking-inner reveal">
-      <p class="eyebrow">Anfrage</p>
-      <h2 class="section-title">Lust auf ein UGC-Video, das nicht nach Werbung aussieht?</h2>
-      <p class="section-sub">
-        Kurz schreiben, Produkt nennen — Rückmeldung meist innerhalb eines Tages.
+    <div class="project-contact">
+      <p class="project-byline">
+        <img src="../assets/img/martin-dehn-avatar.jpg" width="46" height="46" alt="" loading="lazy">
+        Kontakt mit Martin Dehn
       </p>
-      <div class="booking-actions">
-        <a class="btn btn-primary" href="https://wa.me/491624267272" target="_blank" rel="noopener">WhatsApp schreiben</a>
-        <a class="btn btn-ghost" href="mailto:martin.dehn1@gmail.com?subject=UGC-Anfrage">E-Mail schreiben</a>
+      <h2 id="project-question" class="section-title" tabindex="-1">Was hast du vor?</h2>
+      <p class="project-intro" hidden>Wähle ein Thema für deine Nachricht.</p>
+      <div class="project-options" role="group" aria-labelledby="project-question" hidden>
+        <button type="button" data-question="Welche Marke soll ins Video?" data-draft="Moin Martin, ich interessiere mich für ein UGC-Video. Wie läuft eine Zusammenarbeit mit dir ab?" data-subject="UGC-Anfrage">
+          <svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="13.5" height="14" rx="3"/><path d="m15.5 10 6-3.5v11l-6-3.5z"/></svg>
+          <span><strong>UGC für meine Marke</strong><small>Ein Produkt oder eine App zeigen</small></span>
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 3 5 5-5 5"/></svg>
+        </button>
+        <button type="button" data-question="Was soll ich moderieren?" data-draft="Moin Martin, ich möchte dich für eine Moderation anfragen. Können wir über mein Projekt sprechen?" data-subject="Moderationsanfrage">
+          <svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="2" width="8" height="13" rx="4"/><path d="M5 10v1a7 7 0 0 0 14 0v-1M12 18v4m-4 0h8"/></svg>
+          <span><strong>Moderation</strong><small>Messe, Bühne oder Kamera</small></span>
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 3 5 5-5 5"/></svg>
+        </button>
+        <button type="button" data-question="Wann und wo feierst du?" data-draft="Moin Martin, ich würde dich gerne als DJ anfragen. Können wir über Termin und Musik sprechen?" data-subject="DJ-Anfrage">
+          <svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 17V5l12-3v12M9 9l12-3"/><ellipse cx="5.75" cy="18.2" rx="3.25" ry="2.8"/><ellipse cx="17.75" cy="15.2" rx="3.25" ry="2.8"/></svg>
+          <span><strong>DJ für mein Event</strong><small>Party oder Firmenfeier</small></span>
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 3 5 5-5 5"/></svg>
+        </button>
+        <button type="button" data-question="Was möchtest du besprechen?" data-draft="Moin Martin, ich habe eine Idee und würde sie gerne mit dir besprechen. Wann passt es dir?" data-subject="Projektanfrage">
+          <svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a9 9 0 0 1-9 9 10 10 0 0 1-4-.9L3 21l1.5-4.9A9 9 0 1 1 21 11.5Z"/><path d="M8 11.5h.2M12 11.5h.2M16 11.5h.2" stroke-width="2.5"/></svg>
+          <span><strong>Etwas anderes</strong><small>Meine Idee mit dir besprechen</small></span>
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 3 5 5-5 5"/></svg>
+        </button>
       </div>
-      <p class="booking-contact-line">
-        <a href="mailto:martin.dehn1@gmail.com?subject=UGC-Anfrage">martin.dehn1@gmail.com</a>
-        · <a href="https://www.instagram.com/martin.dehn/" target="_blank" rel="noopener">@martin.dehn auf Instagram</a>
+      <div class="project-editor" hidden>
+        <label for="project-message">Deine Nachricht an Martin</label>
+        <textarea id="project-message" rows="5" maxlength="450" autocomplete="off" aria-describedby="project-help"></textarea>
+        <p id="project-help" class="project-help">Du entscheidest in WhatsApp oder deiner Mail-App, ob du die Nachricht abschickst.</p>
+        <div class="project-send">
+          <a class="btn btn-primary" href="https://wa.me/491624267272" target="_blank" rel="noopener noreferrer">WhatsApp öffnen</a>
+          <a class="btn btn-ghost" href="mailto:martin.dehn1@gmail.com">E-Mail öffnen</a>
+        </div>
+        <button type="button">← Anderes Thema wählen</button>
+      </div>
+      <p class="project-direct">
+        <span>Schreib mir direkt</span>
+        <a href="https://wa.me/491624267272" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+        <a href="mailto:martin.dehn1@gmail.com">martin.dehn1@gmail.com</a>
+        <a href="https://www.instagram.com/martin.dehn/" target="_blank" rel="noopener">@martin.dehn</a>
       </p>
     </div>
   </section>
@@ -262,5 +294,6 @@
 </footer>
 
 <script src="../assets/js/main.js"></script>
+<script src="../assets/js/anfrage.js"></script>
 </body>
 </html>
